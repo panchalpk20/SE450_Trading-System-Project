@@ -1,12 +1,4 @@
-panchalpk20: @workspace patch 
-create readme.md file for this project, 
-describe project
-ttech stack
-how to run
-what this project does
-mention this in desctiption that this is acadmic project for SE 450 Object oriented software developement cource, i did it while i was pursuing my masters from depaul university chicago
 
-Workspace: Collecting workspace information# Trading System Project
 
 ## Description
 
